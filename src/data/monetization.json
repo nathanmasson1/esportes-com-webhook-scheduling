@@ -1,0 +1,71 @@
+{
+  "title": "Monetização e Transparência",
+  "lastUpdated": "30 de maio de 2026",
+  "intro": "Esporte 24 horas (https://esporte24horas.com.br/) busca manter uma operação jornalística gratuita e sustentável sem comprometer a independência editorial. Esta página explica como lidamos com publicidade, conteúdo patrocinado, links comerciais e parcerias.",
+  "content": [
+    {
+      "title": "1. Publicidade Programática",
+      "paragraphs": [
+        "Podemos utilizar plataformas de publicidade, como Google AdSense ou serviços semelhantes, para exibir anúncios no portal."
+      ],
+      "items": [
+        "Experiência do leitor: buscamos evitar formatos abusivos que bloqueiem ou prejudiquem o acesso ao conteúdo.",
+        "Separação editorial: anúncios não definem nossas pautas, títulos, conclusões ou correções.",
+        "Segurança: quando disponível, bloqueamos categorias sensíveis, enganosas, ilegais ou incompatíveis com nossos valores editoriais."
+      ],
+      "note": ""
+    },
+    {
+      "title": "2. Conteúdo Patrocinado",
+      "paragraphs": [
+        "Eventualmente, o portal pode publicar conteúdos financiados por parceiros comerciais, como informes, matérias patrocinadas, entrevistas ou projetos especiais."
+      ],
+      "items": [
+        "Identificação obrigatória: todo conteúdo pago deve aparecer com sinalização clara, como \"Patrocinado\", \"Publicidade\" ou \"Informe Publicitário\".",
+        "Critério editorial: não publicamos informações falsas, enganosas ou sem verificação apenas para beneficiar anunciantes.",
+        "Autonomia: parcerias comerciais não impedem correções, atualizações ou apuração crítica quando houver interesse público."
+      ],
+      "note": ""
+    },
+    {
+      "title": "3. Links Comerciais e Afiliados",
+      "paragraphs": [
+        "Alguns conteúdos podem conter links patrocinados ou de afiliados, quando houver relação comercial com produtos, serviços, eventos ou marcas."
+      ],
+      "items": [
+        "Transparência: o leitor será informado quando o portal puder receber comissão por compra, cadastro ou contratação.",
+        "Boas práticas técnicas: links comerciais podem usar atributos como rel=\"sponsored\" ou rel=\"nofollow\".",
+        "Preço ao consumidor: comissões de afiliados não devem aumentar o preço pago pelo leitor."
+      ],
+      "note": ""
+    },
+    {
+      "title": "4. Abuso de Reputação",
+      "paragraphs": [
+        "Não permitimos que o domínio do Esporte 24 horas seja usado para hospedar páginas de terceiros sem supervisão editorial, como cupons, landing pages externas, publieditoriais automatizados ou conteúdos criados apenas para explorar autoridade em buscadores.",
+        "Todo conteúdo comercial publicado deve respeitar identificação, qualidade, revisão humana e utilidade real para o leitor."
+      ],
+      "items": [],
+      "note": ""
+    },
+    {
+      "title": "5. Base Legal e Ética",
+      "paragraphs": [
+        "Nossa política de monetização observa o Código de Defesa do Consumidor, as diretrizes do CONAR e boas práticas de transparência em ambientes digitais.",
+        "Publicidade deve ser reconhecível como publicidade, sem confundir o leitor sobre a natureza do conteúdo."
+      ],
+      "items": [],
+      "note": ""
+    },
+    {
+      "title": "6. Contato Comercial",
+      "paragraphs": [
+        "Para parcerias, publicidade, projetos especiais ou dúvidas sobre monetização, fale com a redação:",
+        "Responsável editorial e comercial: Caio Louns",
+        "E-mail: redacao@esporte24horas.com.br"
+      ],
+      "items": [],
+      "note": ""
+    }
+  ]
+}

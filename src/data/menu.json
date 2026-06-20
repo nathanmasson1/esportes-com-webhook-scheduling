@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "label": "Home",
+      "href": "/",
+      "showCategories": false
+    },
+    {
+      "label": "Futebol",
+      "href": "/blog?cat=futebol",
+      "showCategories": true
+    },
+    {
+      "label": "Ao vivo",
+      "href": "/blog?cat=ao-vivo"
+    },
+    {
+      "label": "Mercado",
+      "href": "/blog?cat=mercado"
+    },
+    {
+      "label": "Brasileirão",
+      "href": "/blog?cat=brasileirao"
+    },
+    {
+      "label": "Internacional",
+      "href": "/blog?cat=internacional"
+    },
+    {
+      "label": "Modalidades",
+      "href": "/blog?cat=modalidades"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/process-sequences",
+      "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/cron/publish-scheduled",
+      "schedule": "0 0 * * *"
+    },
+    {
+      "path": "/api/cron/import-news",
+      "schedule": "0 17 * * *"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/2019/01/06/liberado-corinthians-aceita-e-volante-fica-no-botafogo",
+      "destination": "/liberado-corinthians-aceita-e-volante-fica-no-botafogo",
+      "permanent": true
+    },
+    {
+      "source": "/2019/01/04/cavalieri-e-apresentado-oficialmente-pelo-botafogo-venho-com-o-intuito-de-ajudar",
+      "destination": "/cavalieri-e-apresentado-oficialmente-pelo-botafogo-venho-com-o-intuito-de-ajudar",
+      "permanent": true
+    },
+    {
+      "source": "/2018/12/04/leo-valencia-entra-na-mira-de-grande-clube-da-america-do-sul",
+      "destination": "/leo-valencia-entra-na-mira-de-grande-clube-da-america-do-sul",
+      "permanent": true
+    },
+    {
+      "source": "/2022/03/5-caracteristicas-que-todo-torcedor-de-futebol-fanatico-tem-descubra-se-voce-e-um",
+      "destination": "/5-caracteristicas-que-todo-torcedor-de-futebol-fanatico-tem-descubra-se-voce-e-um",
+      "permanent": true
+    },
+    {
+      "source": "/2018/11/24/renato-portaluppi-pede-super-comissao-tecnica-ao-flamengo",
+      "destination": "/renato-portaluppi-pede-super-comissao-tecnica-ao-flamengo",
+      "permanent": true
+    },
+    {
+      "source": "/2018/12/15/rubens-lopes-abre-o-jogo-sobre-o-cariocao-flamengo-maracana-e-var",
+      "destination": "/rubens-lopes-abre-o-jogo-sobre-o-cariocao-flamengo-maracana-e-var",
+      "permanent": true
+    },
+    {
+      "source": "/2018/11/30/eliminacao-discussao-e-junior-dutra-os-bastidores-da-demissao-de-marcelo-oliveira-no-fluminense",
+      "destination": "/eliminacao-discussao-e-junior-dutra-os-bastidores-da-demissao-de-marcelo-oliveira-no-fluminense",
+      "permanent": true
+    },
+    {
+      "source": "/2018/12/04/leo-valencia-entra-na-mira-de-grande-clube-da-america-do-sul",
+      "destination": "/torino-investe-em-jovens-promessas-do-brasil",
+      "permanent": true
+    },
+    {
+      "source": "/2019/02/04/torino-investe-em-jovens-promessas-do-brasil",
+      "destination": "/arthur-em-milao-inter-quer-brasileiro-do-barcelona-em-negociacao-de-lautaro",
+      "permanent": true
+    },
+    {
+      "source": "/2020/04/arthur-em-milao-inter-quer-brasileiro-do-barcelona-em-negociacao-de-lautaro",
+      "destination": "/arthur-em-milao-inter-quer-brasileiro-do-barcelona-em-negociacao-de-lautaro",
+      "permanent": true
+    },
+    {
+      "source": "/2018/12/06/rhodolfo-analisa-temporada-no-fla-e-afirma-muitos-queriam-estar-aqui",
+      "destination": "/rhodolfo-analisa-temporada-no-fla-e-afirma-muitos-queriam-estar-aqui",
+      "permanent": true
+    },
+    {
+      "source": "/2018/12/17/zagueiro-exalta-luta-contra-o-rebaixamento-e-deseja-mais-chances-do-flu",
+      "destination": "/zagueiro-exalta-luta-contra-o-rebaixamento-e-deseja-mais-chances-do-flu",
+      "permanent": true
+    }
+  ]
+}

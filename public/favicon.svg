@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="favicon-title">
+  <title id="favicon-title">Esporte 24 horas</title>
+  <rect width="64" height="64" rx="12" fill="#081b2f"/>
+  <circle cx="31" cy="33" r="21" fill="#00a66c"/>
+  <path d="M31 12v42M10 33h42M17 20c10 8 19 8 29 0M17 46c10-8 19-8 29 0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M49 7 36 32h12L28 59l6-21H22L49 7z" fill="#f6c945"/>
+</svg>

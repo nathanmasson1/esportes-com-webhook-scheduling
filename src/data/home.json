@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "badge": "Esporte em tempo real",
+    "title": "O jogo não para, a cobertura também não",
+    "subtitle": "Esporte 24 horas acompanha futebol, mercado da bola, agenda de jogos, placares, bastidores e grandes competições com informação rápida e olhar de redação.",
+    "ctaPrimary": {
+      "text": "Ler notícias",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Enviar pauta",
+      "href": "/contato"
+    },
+    "image": "/images/esporte24-hero.png",
+    "stats": [
+      {
+        "number": "24h",
+        "label": "cobertura"
+      },
+      {
+        "number": "7",
+        "label": "editorias"
+      },
+      {
+        "number": "BR",
+        "label": "foco nacional"
+      }
+    ],
+    "featured": [
+      {
+        "tag": "Futebol",
+        "title": "Clubes, seleção, brasileirão, copas e bastidores"
+      },
+      {
+        "tag": "Ao vivo",
+        "title": "Agenda de jogos, placares, escalações e tempo real"
+      },
+      {
+        "tag": "Mercado",
+        "title": "Contratacoes, rumores, renovações e negócios"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "Futebol",
+        "suffix": "",
+        "label": "principal",
+        "detail": "clubes, seleção, brasileirão, libertadores, copas e bastidores"
+      },
+      {
+        "number": "Ao vivo",
+        "suffix": "",
+        "label": "tempo real",
+        "detail": "placares, agenda, escalações, arbitragem e transmissões"
+      },
+      {
+        "number": "Mercado",
+        "suffix": "",
+        "label": "bola",
+        "detail": "contratações, rumores, renovações e janela de transferencias"
+      },
+      {
+        "number": "Modalidades",
+        "suffix": "",
+        "label": "mais esportes",
+        "detail": "vôlei, basquete, tênis, automobilismo, lutas e olímpicos"
+      }
+    ],
+    "brands": [
+      "Futebol",
+      "Ao vivo",
+      "Mercado da bola",
+      "Brasileirão",
+      "Internacional",
+      "Modalidades",
+      "Agenda",
+      "Opinião"
+    ]
+  },
+  "postsGrid": {
+    "label": "Últimas do esporte",
+    "title": "O que está movimentando o jogo agora",
+    "subtitle": "Notícias, bastidores, placares e análises para acompanhar o esporte sem perder tempo.",
+    "limit": 9,
+    "ctaText": "Ver todas as notícias",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre o Esporte 24 horas",
+    "title": "Cobertura esportiva com",
+    "titleAccent": "ritmo de jogo",
+    "text1": "O Esporte 24 horas nasce para acompanhar o que importa dentro e fora de campo, dos grandes clubes aos personagens que movem cada modalidade.",
+    "text2": "A home funciona como uma capa viva do esporte: manchetes claras, agenda, serviço para o torcedor e espaço aberto para sugestões de pauta.",
+    "imagePrimary": "/images/esporte24-hero.png",
+    "imageSecondary": "/images/esporte24-hero.png",
+    "ctaPrimary": {
+      "text": "Conheça a redação",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Tempo real",
+        "description": "Acompanhamos jogos, bastidores, anúncios e fatos relevantes com atualização constante."
+      },
+      {
+        "number": "02",
+        "title": "Serviço para o torcedor",
+        "description": "Organizamos agenda, transmissões, horários, regulamentos e impactos de cada rodada."
+      },
+      {
+        "number": "03",
+        "title": "Olhar amplo",
+        "description": "Futebol e outras modalidades dividem espaço com mercado, opinião, personagens e grandes eventos."
+      }
+    ]
+  }
+}

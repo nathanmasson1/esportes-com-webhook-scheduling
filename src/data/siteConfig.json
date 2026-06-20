@@ -1,0 +1,49 @@
+{
+  "name": "Esporte 24 horas",
+  "description": "Notícias esportivas em tempo real com cobertura de futebol, mercado da bola, brasileirão, modalidades olímpicas, bastidores e agenda de jogos.",
+  "url": "https://esporte24horas.com.br/",
+  "author": "Redacao Esporte 24 horas",
+  "language": "pt-BR",
+  "logo": "/images/logo-esporte24.svg",
+  "footerLogo": "/images/logo-esporte24-light.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "E24",
+  "ctaText": "Enviar pauta",
+  "ctaHref": "/contato",
+  "theme": {
+    "primary": "#00a66c",
+    "accent": "#f6c945",
+    "font": "newsreader",
+    "dark": "#081b2f"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "redacao@esporte24horas.com.br",
+    "phone": "",
+    "address": "Brasil",
+    "name": "Redação"
+  },
+  "legal": {
+    "terms_last_updated": "19 de junho de 2026",
+    "privacy_last_updated": "19 de junho de 2026"
+  },
+  "phone": "",
+  "address": "Brasil",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": "Jornalismo esportivo independente, rapido e direto."
+  },
+  "seo": {
+    "title": "Esporte 24 horas",
+    "description": "Portal de notícias esportivas com placar, futebol, mercado da bola, agenda, bastidores e cobertura das principais modalidades."
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Futebol",
+    "slug": "futebol",
+    "description": "Clubes, seleção, brasileirão, copas, bastidores e notícias de campo"
+  },
+  {
+    "name": "Mercado",
+    "slug": "mercado",
+    "description": "Contratacoes, rumores, renovações, propostas e janela de transferencias"
+  },
+  {
+    "name": "Brasileirão",
+    "slug": "brasileirao",
+    "description": "Série A, Série B, tabela, rodada, classificação e bastidores dos clubes"
+  },
+  {
+    "name": "Internacional",
+    "slug": "internacional",
+    "description": "Champions, Libertadores, seleções, grandes ligas e competições pelo mundo"
+  },
+  {
+    "name": "Modalidades",
+    "slug": "modalidades",
+    "description": "Vôlei, basquete, tênis, automobilismo, lutas, esportes olímpicos e paralímpicos"
+  },
+  {
+    "name": "Opinião",
+    "slug": "opiniao",
+    "description": "Análises, colunas, leitura tática, contexto e bastidores do esporte"
+  }
+]

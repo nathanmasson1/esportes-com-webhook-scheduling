@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 132" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Esporte 24 horas</title>
+  <rect x="2" y="2" width="126" height="126" rx="18" fill="#081b2f"/>
+  <circle cx="65" cy="66" r="38" fill="#00a66c"/>
+  <path d="M65 28v76M27 66h76M39 42c18 13 34 13 52 0M39 90c18-13 34-13 52 0" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M92 16 72 62h21l-28 54 8-41H52L92 16z" fill="#f6c945"/>
+  <text x="154" y="58" fill="#081b2f" font-family="Inter, Arial, sans-serif" font-size="39" font-weight="900">Esporte</text>
+  <text x="154" y="101" fill="#00a66c" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900" letter-spacing="1">24 HORAS</text>
+</svg>

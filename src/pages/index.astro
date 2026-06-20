@@ -1,0 +1,21 @@
+﻿---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import SocialProof from '../components/SocialProof.astro';
+import PostsGrid from '../components/PostsGrid.astro';
+import About from '../components/About.astro';
+import { readData } from '../lib/readData';
+
+const home = readData('home.json');
+---
+
+<BaseLayout
+  title="Home"
+  description="Notícias esportivas em tempo real sobre futebol, mercado da bola, placares, agenda, bastidores e modalidades no Esporte 24 horas."
+  image="/images/esporte24-hero.png"
+>
+  <Hero data={home.hero} />
+  <SocialProof data={home.socialProof} />
+  <PostsGrid data={home.postsGrid} />
+  <About data={home.about} />
+</BaseLayout>
